@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.4.1-rc.1` — *Know the Ground*
+## 🚀 Latest Release: `v3.5.0-rc.1` — *Counting the Cost*
 
-> 📥 **[Download `x4_AiLive-3.4.1.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.4.1-rc.1)**
+> 📥 **[Download `x4_AiLive-3.5.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.0-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.4.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.41**. Keep a backup of your save.
+**Upgrading from `3.4.1`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.50**. Keep a backup of your save.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,13 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.5.0-rc.1` — Counting the Cost](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.0-rc.1) *(Nov 28, 2026)*
+**Builds 923-936 on top of 3.4.1 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** INFLUENCE > THE LEDGER keeps each side's losses in the wars you know of; GOVERNMENT > A PLACE YOU HOLD shows a sector's workers - appeal, labour policy, arrivals and departures, what drives them away; POWER > TRADE shows what your ships and stations earned this week (counting starts at install); the simple TODAY page sums the week; captains' short answers are read more reliably and an unclear one is asked again.
+* **Built, waiting to be seen:** prizes taken when a crippled hostile strikes its colours; carriers that keep their distance and recall their wings; industrial espionage (blueprint theft, both ways); recon that pays (scans, anomaly exits, trade subscriptions, discounts); traffic stops for your laws (off by default); a lighter, spread-out world tick.
+* **Known:** a traffic stop order can misread a long sentence; an officer can report a move as cancelled while the ship is under way after an escape manoeuvre; earnings start empty.
 
 ### 📦 [`v3.4.1-rc.1` — Know the Ground](https://github.com/KennyG1990/AiLive/releases/tag/v3.4.1-rc.1) *(Nov 28, 2026)*
 **Builds 912-922 on top of 3.4.0 RC1.** **A beta: expect bugs.**
