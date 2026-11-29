@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.5.0-rc.1` — *Counting the Cost*
+## 🚀 Latest Release: `v3.5.1-rc.1` — *Plainly Said*
 
-> 📥 **[Download `x4_AiLive-3.5.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.0-rc.1)**
+> 📥 **[Download `x4_AiLive-3.5.1.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.1-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.4.1`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.50**. Keep a backup of your save.
+**Upgrading from `3.5.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.51**. Keep a backup of your save.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,13 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.5.1-rc.1` — Plainly Said](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.1-rc.1) *(Nov 28, 2026)*
+**Builds 937-947 on top of 3.5.0 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** the simple REALMS page says how each realm's wars are going (winning, bleeding, evenly fought); the simple TODAY page says whether people settle where you are; GOVERNMENT's workers follow real change; POWER > TRADE tidied.
+* **Built, waiting to be seen:** an officer no longer reports a running move as cancelled after an escape manoeuvre; councils, governors, station managers, spies, exams, appointments, loans, military requests, trade and inspections read loosely worded model answers more reliably; TODAY lists your laws and FLEET your latest prize; traffic stops (off by default) understand longer orders and travelling patrols.
+* **Known:** a traffic stop by an escort defending its commander can be cancelled at once; an officer can call a dispatched stop impossible; "here instead" is not understood yet; earnings start empty.
 
 ### 📦 [`v3.5.0-rc.1` — Counting the Cost](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.0-rc.1) *(Nov 28, 2026)*
 **Builds 923-936 on top of 3.4.1 RC1.** **A beta: expect bugs.**
