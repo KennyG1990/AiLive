@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.5.2-rc.1` — *Stopped and Searched*
+## 🚀 Latest Release: `v3.6.0-rc.1` — *The World Lives*
 
-> 📥 **[Download `x4_AiLive-3.5.2.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.2-rc.1)**
+> 📥 **[Download `x4_AiLive-3.6.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.6.0-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.5.1`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.52**. Keep a backup of your save.
+**Upgrading from `3.5.2`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.60**. Keep a backup of your save.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,12 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.6.0-rc.1` — The World Lives](https://github.com/KennyG1990/AiLive/releases/tag/v3.6.0-rc.1) *(Nov 29, 2026)*
+**Builds 957-987 on top of 3.5.2 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** the galaxy acts on its own - your officers, every realm's council and the station managers who witness an event decide what to do, and each act is real and reported; officers engage attackers when one of your ships is hit; councils publicly denounce the realm that wronged them and the denounced council must answer; realms run multi-step operations with their own warships until they complete; an officer acting on his own never speaks or appoints in your name. Settings: SOCIAL > WORLD (Independent initiative, Who acts on events), MILITARY > AI FORCES (Realm military operations).
+* **Built, waiting to be seen:** coalitions that rise over days (murmurs, grievance, a named coalition) and ebb; councils and officers weighing a war by five factors, with Art of War framing for officers who have read it; station managers of other realms reacting to events in their sector; Czech, Polish and other accented letters in the dashboard and news pop-up (thanks MrMikeCZE).
 
 ### 📦 [`v3.5.2-rc.1` — Stopped and Searched](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.2-rc.1) *(Nov 29, 2026)*
 **Builds 948-956 on top of 3.5.1 RC1.** **A beta: expect bugs.**
