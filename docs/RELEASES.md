@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.5.1-rc.1` — *Plainly Said*
+## 🚀 Latest Release: `v3.5.2-rc.1` — *Stopped and Searched*
 
-> 📥 **[Download `x4_AiLive-3.5.1.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.1-rc.1)**
+> 📥 **[Download `x4_AiLive-3.5.2.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.2-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.5.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.51**. Keep a backup of your save.
+**Upgrading from `3.5.1`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.52**. Keep a backup of your save.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,13 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.5.2-rc.1` — Stopped and Searched](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.2-rc.1) *(Nov 29, 2026)*
+**Builds 948-956 on top of 3.5.1 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** traffic stops hold - with stops set to WHEN ORDERED an escort leaves its post, halts and searches the freighter, waves it on and rejoins its post, and its pilot reports exactly that; a stop that loses its target says so.
+* **Built, waiting to be seen:** a ship sent away for a stop is no longer reported as having its escort cancelled; ships on mod orders keep their notes, carrier orders load cleanly, and the workforce scan and other ships' hacks no longer flood the game log.
+* **Known:** an officer can still ask which freighter you mean after sending a patrol; a head of state such as Queen Polypheides is spoken to as ordinary crew (being fixed); earnings start empty.
 
 ### 📦 [`v3.5.1-rc.1` — Plainly Said](https://github.com/KennyG1990/AiLive/releases/tag/v3.5.1-rc.1) *(Nov 28, 2026)*
 **Builds 937-947 on top of 3.5.0 RC1.** **A beta: expect bugs.**
