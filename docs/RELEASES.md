@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.7.0-rc.1` — *Real Ships, Real Deals*
+## 🚀 Latest Release: `v3.7.1-rc.1` — *Honest Trade*
 
-> 📥 **[Download `x4_AiLive-3.7.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.0-rc.1)**
+> 📥 **[Download `x4_AiLive-3.7.1.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.1-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.6.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.70**. Keep a backup of your save.
+**Upgrading from `3.7.0` or `3.6.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.71**. Keep a backup of your save.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,12 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.7.1-rc.1` — Honest Trade](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.1-rc.1) *(Nov 30, 2026)*
+**Builds 1011-1017 on top of 3.7.0 RC1.** **A beta: expect bugs. 3.7.0 RC1 users should update.**
+
+* **Fixed:** realms strike trade deals only between stations a freighter can actually reach; a pact that cannot ship says why and lapses; a freighter that reaches a buyer who cannot pay yet waits and tries again before the delivery fails; switching blockades to rivals only stops turning back allies at once, and ending one leaves other operations' orders alone; councils remember their recent spending across a reload; a test command left in 3.7.0 RC1 no longer works for players.
+* **Changed:** a station manager's production favour now sets real stock aside for you for two hours instead of creating goods.
 
 ### 📦 [`v3.7.0-rc.1` — Real Ships, Real Deals](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.0-rc.1) *(Nov 30, 2026)*
 **Builds 988-1010 on top of 3.6.0 RC1.** **A beta: expect bugs.**
