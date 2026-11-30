@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.6.0-rc.1` — *The World Lives*
+## 🚀 Latest Release: `v3.7.0-rc.1` — *Real Ships, Real Deals*
 
-> 📥 **[Download `x4_AiLive-3.6.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.6.0-rc.1)**
+> 📥 **[Download `x4_AiLive-3.7.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.0-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.5.2`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.60**. Keep a backup of your save.
+**Upgrading from `3.6.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.70**. Keep a backup of your save.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,12 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.7.0-rc.1` — Real Ships, Real Deals](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.0-rc.1) *(Nov 30, 2026)*
+**Builds 988-1010 on top of 3.6.0 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** realm trade travels on real freighters that load at the seller and sell at the buyer, paid on arrival - nothing moves by itself; realms only bargain between a station that really sells and one that really buys; a deal that cannot ship lapses and the news says why; a realm's council calls itself into session when something big happens to it, and its captains in the sector hold and fight; blockades - a realm's warships turn back a rival's miners and freighters in its richest sector (POLITICAL > COUNCILS > Realms blockade rich sectors).
+* **Built, waiting to be seen:** trade pacts that send their own freighters shipment by shipment; councils spending their treasury on warships from their own yards, aid to allies and new miners and freighters; opt-in error reports to the author (OTHER > CONNECTION, OFF by default; nothing is sent yet).
 
 ### 📦 [`v3.6.0-rc.1` — The World Lives](https://github.com/KennyG1990/AiLive/releases/tag/v3.6.0-rc.1) *(Nov 29, 2026)*
 **Builds 957-987 on top of 3.5.2 RC1.** **A beta: expect bugs.**
