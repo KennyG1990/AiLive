@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.7.1-rc.1` — *Honest Trade*
+## 🚀 Latest Release: `v3.7.2-rc.1` — *Honest Receipts*
 
-> 📥 **[Download `x4_AiLive-3.7.1.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.1-rc.1)**
+> 📥 **[Download `x4_AiLive-3.7.2.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.2-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.7.0` or `3.6.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.71**. Keep a backup of your save.
+**Upgrading from `3.7.1`, `3.7.0` or `3.6.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.72**. Keep a backup of your save.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,12 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.7.2-rc.1` — Honest Receipts](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.2-rc.1) *(Nov 30, 2026)*
+**Builds 1018-1027 on top of 3.7.1 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** realm trade pacts delivered end to end on real freighters - loaded at the seller's factory, sold at the buyer, shipment after shipment.
+* **Fixed:** trade deliveries record what the buyer really paid; no denunciation for receiving a gift, a pact or a paid peace; a council called into session really sits and a binding decree is not taken as refused when the council only waits; the news names the realm that spoke out; officers report only on enemies you have observed; no unrelated memories in conversation; ending a blockade no longer cancels a guard's other orders; a test tool that could create ships was removed.
 
 ### 📦 [`v3.7.1-rc.1` — Honest Trade](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.1-rc.1) *(Nov 30, 2026)*
 **Builds 1011-1017 on top of 3.7.0 RC1.** **A beta: expect bugs. 3.7.0 RC1 users should update.**
