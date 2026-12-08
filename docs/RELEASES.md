@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.7.2-rc.1` — *Honest Receipts*
+## 🚀 Latest Release: `v3.8.0-rc.1` — *Their Own People*
 
-> 📥 **[Download `x4_AiLive-3.7.2.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.2-rc.1)**
+> 📥 **[Download `x4_AiLive-3.8.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.0-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.7.1`, `3.7.0` or `3.6.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.72**. Keep a backup of your save.
+**Upgrading from `3.7.2`, `3.7.1` or `3.7.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.80**. Keep a backup of your save, and a second save slot.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,14 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.8.0-rc.1` — Their Own People](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.0-rc.1) *(Dec 8, 2026)*
+**Builds 1028-1085 on top of 3.7.2 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** your own crew take their race's temperament and know what they are by birth; CORPS officers get a life story from their own people; type 1, 2 or 3 to say a suggested line; safe passage agreed in conversation and paid once.
+* **Fixed (seen in game):** records the game dropped from a save come back from the mod's backup journal; the journal stays small (420 MB to 33 MB in testing); honours, ranks and service history are kept as earned; your own crew never ask you for payment.
+* **Built, waiting to be seen:** escort charters in conversation, council offensives with real fleets, convoy escorts, passes honoured by police and pirates, refunds paid later, officers held to their word, Jev (optional).
+* **Known:** rarely, a save can lose some text when it is written (a game-engine timing issue); keep a second save slot.
 
 ### 📦 [`v3.7.2-rc.1` — Honest Receipts](https://github.com/KennyG1990/AiLive/releases/tag/v3.7.2-rc.1) *(Nov 30, 2026)*
 **Builds 1018-1027 on top of 3.7.1 RC1.** **A beta: expect bugs.**
