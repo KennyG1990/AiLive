@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.8.0-rc.1` — *Their Own People*
+## 🚀 Latest Release: `v3.8.1-rc.1` — *Ships for Hire*
 
-> 📥 **[Download `x4_AiLive-3.8.0.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.0-rc.1)**
+> 📥 **[Download `x4_AiLive-3.8.1.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.1-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.7.2`, `3.7.1` or `3.7.0`:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.80**. Keep a backup of your save, and a second save slot.
+**Upgrading from `3.8.0` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.81**. Keep a backup of your save, and a second save slot.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,14 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.8.1-rc.1` — Ships for Hire](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.1-rc.1) *(Dec 9, 2026)*
+**Builds 1086-1105 on top of 3.8.0 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** hire a warship captain's own ship as an escort by conversation, with the price and cancellation terms on a card before anything is charged; captains check what is free as soon as you open the channel; with escort charters off no captain takes your money for one; governors fix what they can at your stations within your allowance and report only what they did.
+* **Faster (seen in game):** officers, inbox and world state are back about 3 seconds after a save loads instead of over several minutes; a smaller slowdown in the first minutes after a load.
+* **Built, waiting to be seen:** council offensives with real fleets, convoy escorts, passes honoured by police and pirates, refunds paid later, officers held to their word, Jev (optional).
+* **Known:** rarely, a save can lose some text when it is written (a game-engine timing issue; this release moves the mod's own messages onto a safer path); keep a second save slot.
 
 ### 📦 [`v3.8.0-rc.1` — Their Own People](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.0-rc.1) *(Dec 8, 2026)*
 **Builds 1028-1085 on top of 3.7.2 RC1.** **A beta: expect bugs.**
