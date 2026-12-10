@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.8.1-rc.1` — *Ships for Hire*
+## 🚀 Latest Release: `v3.8.2-rc.1` — *A Logbook of Your Own*
 
-> 📥 **[Download `x4_AiLive-3.8.1.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.1-rc.1)**
+> 📥 **[Download `x4_AiLive-3.8.2.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.2-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.8.0` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.81**. Keep a backup of your save, and a second save slot.
+**Upgrading from `3.8.1` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.82**. Keep a backup of your save, and a second save slot.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,14 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.8.2-rc.1` — A Logbook of Your Own](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.2-rc.1) *(Dec 10, 2026)*
+**Builds 1106-1122 on top of 3.8.1 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** AiLive reports can go to their own Logbook tabs (government, military, news, economy, personnel) instead of the Messages inbox: set SETTINGS > OTHER > COMMS > AiLive reports go to > AILIVE TABS; governors send a station miner to prospect for the ore their stations need, give way to your urgent orders and wait an hour after you cancel one; a governed station that is destroyed, captured or left without a manager ends the governorship, with a notice.
+* **Fixes (seen in game):** reply traffic spread across frames (the longest reply-handling frame went from about 118 ms to about 2 ms in testing); faction names without stray colour codes; governor titles never blank.
+* **Built, waiting to be seen:** clearing a whole AiLive tab, show-on-map from a report, a prospecting miner's probe deployment and return to mining.
+* **Known:** a single long reply can still cause a brief hitch; rarely, a save can lose some text when it is written (keep a second save slot); a governorship lost while you were away is missing from the governor's own log.
 
 ### 📦 [`v3.8.1-rc.1` — Ships for Hire](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.1-rc.1) *(Dec 9, 2026)*
 **Builds 1086-1105 on top of 3.8.0 RC1.** **A beta: expect bugs.**
