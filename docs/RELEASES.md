@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.8.3-rc.1` — *A Galaxy That Talks Back*
+## 🚀 Latest Release: `v3.8.4-rc.1` — *Realms That Fight Back*
 
-> 📥 **[Download `x4_AiLive-3.8.3.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.3-rc.1)**
+> 📥 **[Download `x4_AiLive-3.8.4.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.4-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.8.2` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.83**. Keep a backup of your save, and a second save slot.
+**Upgrading from `3.8.3` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.84**. Keep a backup of your save, and a second save slot.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,14 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.8.4-rc.1` — Realms That Fight Back](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.4-rc.1) *(Dec 11, 2026)*
+**Builds 1141-1167 on top of 3.8.3 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** other realms' captains go after the hostiles in their sectors, even far across them, and pull back from fights they cannot win; station managers call on their realm for protection and real ships answer; denunciations make the news; your own captains report straight (docked means docked, honest morale, condition told once, no promised repairs that are not arranged, orders named as the game names them).
+* **Fixes (seen in game):** a new order from another realm's captain replaces his previous one; station managers no longer mistake a lost capital ship for a captured one.
+* **Built, waiting to be seen:** a badly damaged captain asks your leave to go for repairs.
+* **Known:** docking does not repair a ship and no captain can order repairs yet; rarely, a save can lose some text when it is written (keep a second save slot).
 
 ### 📦 [`v3.8.3-rc.1` — A Galaxy That Talks Back](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.3-rc.1) *(Dec 11, 2026)*
 **Builds 1123-1140 on top of 3.8.2 RC1.** **A beta: expect bugs.**
