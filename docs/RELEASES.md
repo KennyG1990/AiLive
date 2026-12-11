@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.8.2-rc.1` — *A Logbook of Your Own*
+## 🚀 Latest Release: `v3.8.3-rc.1` — *A Galaxy That Talks Back*
 
-> 📥 **[Download `x4_AiLive-3.8.2.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.2-rc.1)**
+> 📥 **[Download `x4_AiLive-3.8.3.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.3-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.8.1` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.82**. Keep a backup of your save, and a second save slot.
+**Upgrading from `3.8.2` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.83**. Keep a backup of your save, and a second save slot.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,14 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.8.3-rc.1` — A Galaxy That Talks Back](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.3-rc.1) *(Dec 11, 2026)*
+**Builds 1123-1140 on top of 3.8.2 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** other realms' captains who act on their own make the news, with their reason in their own words (several pilots on one event make one story); station managers quote their station's real wares, stock and prices and nothing else; your pilots answer honestly about morale.
+* **Fixes (seen in game):** production favors set real stock aside and create nothing; a governorship lost while you were away shows in the governor's own log; clearing an AiLive Logbook tab right after a load works.
+* **Built, waiting to be seen:** a captain who acts in your sector hails you himself; no escort class offered without a ship for it; officers' records and council meetings spread over many frames for fewer stutters. Setting: SETTINGS > SOCIAL > WORLD > Hearing of their acts.
+* **Known:** most captains' own decisions are still "hold this sector"; rarely, a save can lose some text when it is written (keep a second save slot).
 
 ### 📦 [`v3.8.2-rc.1` — A Logbook of Your Own](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.2-rc.1) *(Dec 10, 2026)*
 **Builds 1106-1122 on top of 3.8.1 RC1.** **A beta: expect bugs.**
