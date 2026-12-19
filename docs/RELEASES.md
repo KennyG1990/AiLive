@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.8.4-rc.1` — *Realms That Fight Back*
+## 🚀 Latest Release: `v3.8.5-rc.1` — *A Crew of Your Own*
 
-> 📥 **[Download `x4_AiLive-3.8.4.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.4-rc.1)**
+> 📥 **[Download `x4_AiLive-3.8.5.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.5-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.8.3` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.84**. Keep a backup of your save, and a second save slot.
+**Upgrading from `3.8.4` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.85**. Keep a backup of your save, and a second save slot.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,14 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.8.5-rc.1` — A Crew of Your Own](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.5-rc.1) *(Dec 19, 2026)*
+**Builds 1168-1195 on top of 3.8.4 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** companions - name anyone in your service your wingman, right hand, friend, family or rival, give them traits and a note, and write their past with 'you pick' blanks that FILL THE BLANKS drafts; WORLD > YOUR PEOPLE finds any captain or crew member by name; a line that would bind them instead of telling their past is set aside; shipmates know each other; personal talk stays personal; memories read like memories and say how long ago.
+* **Fixes (seen in game):** AiLive payments show in the Transaction Log; with Player2, quick readings use its decision service by default.
+* **Built, waiting to be seen:** bonds and memories no longer fade with time or SETA; shared deeds build closeness; a Beloved companion; THEIR FILE on the channel; a written past for crew below the captain.
+* **Known:** companions must be in your own service; rarely, a save can lose some text when it is written (keep a second save slot).
 
 ### 📦 [`v3.8.4-rc.1` — Realms That Fight Back](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.4-rc.1) *(Dec 11, 2026)*
 **Builds 1141-1167 on top of 3.8.3 RC1.** **A beta: expect bugs.**
