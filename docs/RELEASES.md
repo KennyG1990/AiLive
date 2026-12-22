@@ -10,12 +10,12 @@
 
 ---
 
-## 🚀 Latest Release: `v3.8.5-rc.1` — *A Crew of Your Own*
+## 🚀 Latest Release: `v3.8.6-rc.1` — *Love Takes Time*
 
-> 📥 **[Download `x4_AiLive-3.8.5.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.5-rc.1)**
+> 📥 **[Download `x4_AiLive-3.8.6.zip` on GitHub Releases](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.6-rc.1)**
 > *(Always download the **`x4_AiLive-*.zip`** package under **Assets**—do not download GitHub's automatic "Source code" zip!)*
 
-**Upgrading from `3.8.4` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.85**. Keep a backup of your save, and a second save slot.
+**Upgrading from `3.8.5` or earlier 3.x:** replace the whole `x4_ai_influence` folder, make sure X4's **Protected UI Mode** is off, then restart X4 and load your save. The extension list shows **3.86**. Keep a backup of your save, and a second save slot.
 
 ### ⚠️ Still important if you skipped `2.4.0`: the save-safety fix
 Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI model emitted multibyte typographic characters that were split in half during string truncation. **`v2.4.0-rc.1` and later sanitize every text string before it reaches the save.**
@@ -23,6 +23,14 @@ Builds **`2.3.0` and earlier** could corrupt AiLive's saved memory if the AI mod
 ---
 
 ## 🗓️ Release Timeline & What's Inside Each Build
+
+### 📦 [`v3.8.6-rc.1` — Love Takes Time](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.6-rc.1) *(Dec 22, 2026)*
+**Builds 1196-1229 on top of 3.8.5 RC1.** **A beta: expect bugs.**
+
+* **New (seen in game):** what you say to each other is kept for the whole campaign and found by meaning; romance that is earned step by step, with a wedding, crew who talk, and an end when it is over; shipmates who are people to each other; easier written pasts; your captains choose in a fight and take `/approve` or `/belay`, and may escort a trader under attack; other realms' captains know the odds; a private conversation on your own model (off by default).
+* **Settings:** *Word gets around*, *Partners can leave you*, and *Defend allied stations*, now on by default.
+* **Built, waiting to be seen:** captains defending a friendly station; a partner hearing of your wedding to another; salvage captains going for a wreck; traders and escorts returning when it is quiet.
+* **Known:** romance is for people in your own service; rarely, a save can lose some text when it is written (keep a second save slot).
 
 ### 📦 [`v3.8.5-rc.1` — A Crew of Your Own](https://github.com/KennyG1990/AiLive/releases/tag/v3.8.5-rc.1) *(Dec 19, 2026)*
 **Builds 1168-1195 on top of 3.8.4 RC1.** **A beta: expect bugs.**
