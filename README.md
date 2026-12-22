@@ -18,7 +18,7 @@
 
 **AiLive changes everything.**
 
-Powered by **Player2**, AiLive breathes a scheming, remembering, high-stakes social and political soul directly into X4's simulation. Every captain on your bridge, every greedy Teladi station manager, and every desperate faction envoy has a voice, a memory, a breaking point, and an agenda.
+Powered by the AI you choose—**Player2**, **OpenRouter** or **your own model**—AiLive breathes a scheming, remembering, high-stakes social and political soul directly into X4's simulation. Every captain on your bridge, every greedy Teladi station manager, and every desperate faction envoy has a voice, a memory, a breaking point, and an agenda.
 
 > 💬 **No dialogue trees. No canned scripts. No fake spawns.**
 > Speak in your own words across the comm-link—and watch the galaxy answer back with **real ships, real credits, real grudges, and real consequences.**
@@ -148,7 +148,29 @@ Every campaign in **AiLive** creates emergent, unscripted drama that feels like 
 AiLive is built on one ironclad rule: **No Magic. No Cheating.**
 * ✅ **Real Ships, Real Cargo, Real Credits:** The AI never spawns ships out of thin air or teleports wares. Every trade deal uses physical cargo hulls; every fleet movement uses X4's actual order queue; every tribute payment comes from real faction coffers.
 * ✅ **Save-Safe & Deterministic Guardrails:** AI personalities propose actions, but X4's deterministic engine validates every single order, credit transfer, and rank change.
-* ✅ **Zero-Headache Setup with Player2:** No clunky Python bridges to babysit, no local server scripts, and no API keys required out of the box. Just run the **Player2** app, drop the mod into `extensions/`, and launch X4!
+* ✅ **Zero-Headache Setup:** No clunky Python bridges to babysit and no scripts to run. Start the **Player2** app (no API key needed) or connect straight to **OpenRouter** with your own key and no extra app. Then drop the mod into `extensions/` and launch X4!
+
+---
+
+## 🔌 Choose Your AI — and Know Where Your Words Go
+
+Your characters need an AI to think with. **You pick which one**, and you can switch any time under **SETTINGS > OTHER > CONNECTION**.
+
+| Your AI | What you need | Where your conversations go |
+| :--- | :--- | :--- |
+| 🎮 **Player2** *(default)* | The free [Player2](https://player2.game) desktop app, signed in and running. No API key. | Through the app to Player2's cloud. Its [privacy policy](https://player2.game/privacy) allows using the information it collects to train AI models, and sharing some of it, such as identifiers and inferred interests, with advertisers. |
+| 🔑 **OpenRouter** | **No extra app.** An [OpenRouter](https://openrouter.ai) account and API key; you pay OpenRouter for what you use. | Straight to OpenRouter, then to the company hosting the model you pick. Its [privacy policy](https://openrouter.ai/privacy) says OpenRouter doesn't train on your text, but model hosts set their own rules and some may. |
+| 🖥️ **Your own server** | A model server such as Ollama, llama.cpp, KoboldCpp or LM Studio, on your PC or another PC on your network. Small models work but make weaker characters: Qwen3.5-4B runs beside X4 on a 12 GB card, and does best with simple orders. | To the address you enter. |
+
+**Setting up OpenRouter:** choose **OPENROUTER** as the conversation service, copy your key, and press **SAVE KEY FROM CLIPBOARD**. Windows encrypts the key for your account, and it never goes into your saves or logs.
+
+**Good to know:**
+* 🤐 With a cloud service, don't type anything into a conversation that you want to keep private.
+* 🏠 With your own server, two optional settings still use the cloud: **Jev**, and **Private conversations** when set to **OPENROUTER**. Both are off unless you turn them on.
+* 📮 Error reports to the author are **off by default**. If you turn them on, they never include your conversations, your saves or your API key.
+* 🧩 Wondering about the DLLs in the zip? See **[About the Three DLL Files](docs/ABOUT-THE-DLLS.md)** for what each one does and how to verify it.
+
+*Privacy policies checked 22 December 2026. They can change, so read the current versions before you decide.*
 
 ---
 
@@ -157,7 +179,7 @@ AiLive is built on one ironclad rule: **No Magic. No Cheating.**
 | Section | What You'll Find Inside |
 | :--- | :--- |
 | 🚀 **[Download Latest Release](https://github.com/KennyG1990/AiLive/releases)** | Grab the ready-to-install `x4_AiLive` zip archive from GitHub Releases. |
-| 📦 **[Releases & Changelog](docs/RELEASES.md)** | Version-by-version release history (`v3.4.0 RC1` down to `v2.0.1`), upgrade notes, and save-safety fixes. |
+| 📦 **[Releases & Changelog](docs/RELEASES.md)** | Version-by-version release history (`v3.8.6 RC1` down to `v2.0.1`), upgrade notes, and save-safety fixes. |
 | 📖 **[Player Guide](docs/PLAYER-GUIDE.md)** | 2-minute installation, Player2 setup, and a hands-on guide to your first 15 minutes in game. |
 | 📚 **[Read Docs (Field Manual)](docs/READ-DOCS.md)** | Chat commands (`whereis`, `range`, `/raw`), Hub tabs, the 7 Naval Ranks, and all 22+ Honours & Ribbons. |
 | 🛠️ **[Under the Hood](docs/UNDER-THE-HOOD.md)** | How AiLive works inside X4: deterministic guardrails, person-level secret ledgers, AARs, and 90+ automated test gates. |
