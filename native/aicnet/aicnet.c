@@ -15,6 +15,7 @@
 #include <string.h>
 #include <stdlib.h>
 #include <stdio.h>
+#include <wchar.h>
 #include "lua.h"
 #include "lauxlib.h"
 
@@ -548,10 +549,96 @@ static int l_keyclear(lua_State *L)
     return 1;
 }
 
+/* The backup journal stages beside its destination and leaves the live copy alone until replacement. */
+static int journal_replace_error(lua_State *L, const char *phase, DWORD error)
+{
+    lua_pushboolean(L, 0);
+    lua_pushfstring(L, "%s failed (Windows %d)", phase, (int)error);
+    return 2;
+}
+
+static int l_journal_replace(lua_State *L)
+{
+    static volatile LONG sequence;
+    static const wchar_t prefix[] = L"aic_journal_";
+    const char *phase = "journal path";
+    size_t path_len, size;
+    const char *raw_path = luaL_checklstring(L, 1, &path_len);
+    const char *contents = luaL_checklstring(L, 2, &size);
+    wchar_t staged[MAX_PATH + 96];
+    wchar_t *path;
+    const wchar_t *base, *digit;
+    DWORD attributes, error = ERROR_INVALID_PARAMETER;
+    HANDLE f;
+    size_t offset = 0;
+
+    if (path_len == 0 || memchr(raw_path, '\0', path_len) || size == 0 || contents[size - 1] != '\n')
+        return journal_replace_error(L, phase, error);
+    path = to_wide(raw_path, path_len);
+    if (!path) return journal_replace_error(L, phase, error);
+    for (wchar_t *p = path; *p; ++p) if (*p == L'/') *p = L'\\';
+    base = wcsrchr(path, L'\\');
+    if (!base || wcslen(path) >= MAX_PATH ||
+        !((path[0] >= L'A' && path[0] <= L'Z' && path[1] == L':' && path[2] == L'\\') ||
+          (path[0] >= L'a' && path[0] <= L'z' && path[1] == L':' && path[2] == L'\\') ||
+          (path[0] == L'\\' && path[1] == L'\\'))) goto done;
+    ++base;
+    if (wcsncmp(base, prefix, _countof(prefix) - 1) != 0) goto done;
+    digit = base + _countof(prefix) - 1;
+    if (*digit < L'0' || *digit > L'9') goto done;
+    do { ++digit; } while (*digit >= L'0' && *digit <= L'9');
+    if (wcscmp(digit, L".jlog") != 0) goto done;
+    attributes = GetFileAttributesW(path);
+    if (attributes == INVALID_FILE_ATTRIBUTES) {
+        error = GetLastError();
+        goto done;
+    }
+    if (attributes & (FILE_ATTRIBUTE_DIRECTORY | FILE_ATTRIBUTE_REPARSE_POINT)) goto done;
+    if (_snwprintf_s(staged, _countof(staged), _TRUNCATE, L"%s.stage-%lu-%llu-%ld.tmp",
+                      path, (unsigned long)GetCurrentProcessId(), (unsigned long long)GetTickCount64(),
+                      (long)InterlockedIncrement(&sequence)) < 0) goto done;
+
+    phase = "journal staging";
+    f = CreateFileW(staged, GENERIC_WRITE, 0, NULL, CREATE_NEW, FILE_ATTRIBUTE_NORMAL, NULL);
+    if (f == INVALID_HANDLE_VALUE) {
+        error = GetLastError();
+        goto done;
+    }
+    error = ERROR_SUCCESS;
+    phase = "journal write";
+    while (offset < size) {
+        size_t left = size - offset;
+        DWORD chunk = left > 1048576u ? 1048576u : (DWORD)left;
+        DWORD wrote = 0;
+        if (!WriteFile(f, contents + offset, chunk, &wrote, NULL)) { error = GetLastError(); break; }
+        if (wrote != chunk) { error = ERROR_WRITE_FAULT; break; }
+        offset += wrote;
+    }
+    if (error == ERROR_SUCCESS && !FlushFileBuffers(f)) {
+        phase = "journal flush";
+        error = GetLastError();
+    }
+    if (!CloseHandle(f) && error == ERROR_SUCCESS) {
+        phase = "journal close";
+        error = GetLastError();
+    }
+    if (error == ERROR_SUCCESS && !MoveFileExW(staged, path, MOVEFILE_REPLACE_EXISTING | MOVEFILE_WRITE_THROUGH)) {
+        phase = "journal replace";
+        error = GetLastError();
+    }
+    if (error != ERROR_SUCCESS) DeleteFileW(staged);
+done:
+    free(path);
+    if (error != ERROR_SUCCESS) return journal_replace_error(L, phase, error);
+    lua_pushboolean(L, 1);
+    return 1;
+}
+
 __declspec(dllexport) int luaopen_aicnet(lua_State *L)
 {
     const luaL_Reg fns[] = {{"request", l_request}, {"poll", l_poll}, {"cancel", l_cancel},
-        {"keyset", l_keyset}, {"keyclip", l_keyclip}, {"keyinfo", l_keyinfo}, {"keyclear", l_keyclear}, {NULL, NULL}};
+        {"keyset", l_keyset}, {"keyclip", l_keyclip}, {"keyinfo", l_keyinfo}, {"keyclear", l_keyclear},
+        {"journal_replace", l_journal_replace}, {NULL, NULL}};
     HMODULE self = NULL;
     int i;
     InitOnceExecuteOnce(&g_once, aicnet_init, NULL, NULL);

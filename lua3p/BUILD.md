@@ -32,7 +32,9 @@ First-party foreground-only allowlisted key polling; no retained state or hooks.
 
 ## aicnet (inside luasocket/core.dll)
 
-First-party source: `native/aicnet/aicnet.c` SHA256 `638a5268db7272b493002eba47215e645b73c340214454dd6ff6146fb066f352`, compiled into core.dll beside the unmodified LuaSocket sources and linked to Windows winhttp.lib and crypt32.lib. HTTPS requests run on a worker thread through Windows WinHTTP (system TLS 1.2+ and certificate store; certificate errors are never ignored). API keys are protected with Windows DPAPI for the current user in %LOCALAPPDATA%\AiLive\keys, bound to one host, never stored in a save and never returned to Lua; the DLL adds the Authorization header itself, only over HTTPS, only to that host, with redirects refused. A key can be saved straight from the Windows clipboard on the player's press (user32.lib; the clipboard is emptied afterwards), so it is never typed or shown.
+First-party source: `native/aicnet/aicnet.c` SHA256 `ce33ec118d29ca6448f76199b8afbb403239274103f9be29e5b0bda20ae4ebf5` (LF line endings, as published here), compiled into core.dll beside the unmodified LuaSocket sources and linked to Windows winhttp.lib and crypt32.lib. HTTPS requests run on a worker thread through Windows WinHTTP (system TLS 1.2+ and certificate store; certificate errors are never ignored). API keys are protected with Windows DPAPI for the current user in %LOCALAPPDATA%\AiLive\keys, bound to one host, never stored in a save and never returned to Lua; the DLL adds the Authorization header itself, only over HTTPS, only to that host, with redirects refused. A key can be saved straight from the Windows clipboard on the player's press (user32.lib; the clipboard is emptied afterwards), so it is never typed or shown.
+
+The backup journal uses the native journal replacement only after staging and flushing the entire new file beside the existing journal. A refused replacement leaves the old journal available.
 
 ## Toolchain and exact build commands
 
@@ -68,7 +70,7 @@ The commands are passed via core.rsp, cjson.rsp and aickeys.rsp to avoid command
 | aickeys/aickeys.dll | `449931735c7d2c719d085b03a4e90a0cf9b88d5da6aa457ae20f4ac29d68caf7` |
 | cjson/cjson.dll | `75cde82d74d0d2f350bd0fee30bbf5971787d11f5b657a9381ab946132a11051` |
 | json.lua | `0eaccda57fabc0330736de25f45cf589821a42b5e0fe02e4e3125f7dc0bf2b7e` |
-| luasocket/core.dll | `71a5130abe786cae978e602f2436f6acfabda9cb8f9c13896f781f9dc9e4121f` |
+| luasocket/core.dll | `a27ddf073d5fbdf16946bfc7547a5b00e3789c19f5018a6168bbf23ff54e1ce5` |
 | luasocket/socket.lua | `a92ae132ce092dc5b8e164ccbc7c737f987b8bbbd481b531db9b64d6c2be4e11` |
 
 BUILD.md is excluded from its own hash table. Static validation and in-game acceptance are separate; a successful compile alone does not establish compatibility in X4.
